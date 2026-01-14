@@ -1,0 +1,28 @@
+{
+	"defaultEnv" : "QA",
+	
+	"enviornment" : {
+		
+		"QA" : {
+			"browserName" : "chrome",
+			
+			"baseUrl" : "https://www.makemytrip.com/"
+
+
+		},
+		
+		"stage" : {
+			"browserName" : "chrome",
+			"baseUrl" : "https://www.makemytrip.com/"
+			
+			
+		},
+		
+		"prod" : {
+		"browserName" : "chrome",
+		"baseUrl" : "https://www.makemytrip.com/"
+		
+			
+		}
+	}
+}
