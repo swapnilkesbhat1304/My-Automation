@@ -14,10 +14,11 @@ import org.openqa.selenium.WebDriver;
 public class ScrenshotUtility {
 	
 	public static String captureScreenshot(WebDriver driver, String scenarioName) {
+		
 		String timestamp = new SimpleDateFormat("yyyy-MM-dd_HH-mm-ss").format(new Date());
 		  String fileName = scenarioName.replaceAll(" ", "_")
 	                + "_" + timestamp + ".png";	
-		  String filePath = "\"C:\\swapnil\\java velocity\\screenshotjava\"/" + fileName;
+		  String filePath = "C:\\Users\\ASUS\\git\\My-Automation\\MakMyTrip_Automation\\Screenshot" + fileName;
 		File src = ((TakesScreenshot) driver).getScreenshotAs(OutputType.FILE);
 		try {
 			FileUtils.copyFile(src, new File(filePath));

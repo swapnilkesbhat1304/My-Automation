@@ -1,7 +1,7 @@
 {
 	"defaultEnv" : "QA",
 	
-	"enviornment" : {
+	"environment" : {
 		
 		"QA" : {
 			"browserName" : "chrome",
