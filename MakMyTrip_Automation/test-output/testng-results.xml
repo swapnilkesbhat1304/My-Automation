@@ -2,26 +2,26 @@
 <testng-results ignored="0" total="2" passed="0" failed="2" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-01-14T07:40:31 IST" name="Default suite" finished-at="2026-01-14T07:40:33 IST" duration-ms="1854">
+  <suite started-at="2026-01-20T18:24:39 IST" name="Default suite" finished-at="2026-01-20T18:24:40 IST" duration-ms="1559">
     <groups>
       <group name="cucumber">
         <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.Testrunner@59474f18]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
       </group> <!-- cucumber -->
     </groups>
-    <test started-at="2026-01-14T07:40:31 IST" name="Default test" finished-at="2026-01-14T07:40:33 IST" duration-ms="1854">
+    <test started-at="2026-01-20T18:24:39 IST" name="Default test" finished-at="2026-01-20T18:24:40 IST" duration-ms="1559">
       <class name="runner.Testrunner">
-        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:runner.Testrunner@59474f18]" started-at="2026-01-14T07:40:31 IST" name="setUpClass" finished-at="2026-01-14T07:40:32 IST" duration-ms="624" status="PASS">
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:runner.Testrunner@59474f18]" started-at="2026-01-20T18:24:39 IST" name="setUpClass" finished-at="2026-01-20T18:24:39 IST" duration-ms="534" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@9f46d94]]>
+                <![CDATA[org.testng.TestRunner@18cc679e]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUpClass -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.Testrunner@59474f18]" started-at="2026-01-14T07:40:32 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-01-14T07:40:33 IST" duration-ms="982" status="FAIL">
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.Testrunner@59474f18]" started-at="2026-01-20T18:24:39 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-01-20T18:24:40 IST" duration-ms="815" status="FAIL">
           <params>
             <param index="0">
               <value>
@@ -36,11 +36,11 @@
           </params>
           <exception class="java.lang.NullPointerException">
             <message>
-              <![CDATA[Cannot invoke "config.RootConfig.getEnvioronment()" because "config.ConfigReader.config" is null]]>
+              <![CDATA[Cannot invoke "config.RootConfig.getDefaultEnv()" because "config.ConfigReader.config" is null]]>
             </message>
             <full-stacktrace>
-              <![CDATA[java.lang.NullPointerException: Cannot invoke "config.RootConfig.getEnvioronment()" because "config.ConfigReader.config" is null
-at config.ConfigReader.getActiveEnironment(ConfigReader.java:39)
+              <![CDATA[java.lang.NullPointerException: Cannot invoke "config.RootConfig.getDefaultEnv()" because "config.ConfigReader.config" is null
+at config.ConfigReader.getActiveEnironment(ConfigReader.java:32)
 at driversetup.DriverFactory.setup(DriverFactory.java:19)
 at hooks.CoreHooks.beforeScenario(CoreHooks.java:23)
 ]]>
@@ -49,7 +49,7 @@ at hooks.CoreHooks.beforeScenario(CoreHooks.java:23)
           <reporter-output>
           </reporter-output>
         </test-method> <!-- runScenario -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.Testrunner@59474f18]" started-at="2026-01-14T07:40:33 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-01-14T07:40:33 IST" duration-ms="114" status="FAIL">
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runner.Testrunner@59474f18]" started-at="2026-01-20T18:24:40 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-01-20T18:24:40 IST" duration-ms="100" status="FAIL">
           <params>
             <param index="0">
               <value>
@@ -64,11 +64,11 @@ at hooks.CoreHooks.beforeScenario(CoreHooks.java:23)
           </params>
           <exception class="java.lang.NullPointerException">
             <message>
-              <![CDATA[Cannot invoke "config.RootConfig.getEnvioronment()" because "config.ConfigReader.config" is null]]>
+              <![CDATA[Cannot invoke "config.RootConfig.getDefaultEnv()" because "config.ConfigReader.config" is null]]>
             </message>
             <full-stacktrace>
-              <![CDATA[java.lang.NullPointerException: Cannot invoke "config.RootConfig.getEnvioronment()" because "config.ConfigReader.config" is null
-at config.ConfigReader.getActiveEnironment(ConfigReader.java:39)
+              <![CDATA[java.lang.NullPointerException: Cannot invoke "config.RootConfig.getDefaultEnv()" because "config.ConfigReader.config" is null
+at config.ConfigReader.getActiveEnironment(ConfigReader.java:32)
 at driversetup.DriverFactory.setup(DriverFactory.java:19)
 at hooks.CoreHooks.beforeScenario(CoreHooks.java:23)
 ]]>
@@ -77,7 +77,7 @@ at hooks.CoreHooks.beforeScenario(CoreHooks.java:23)
           <reporter-output>
           </reporter-output>
         </test-method> <!-- runScenario -->
-        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:runner.Testrunner@59474f18]" started-at="2026-01-14T07:40:33 IST" name="tearDownClass" finished-at="2026-01-14T07:40:33 IST" duration-ms="7" status="PASS">
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:runner.Testrunner@59474f18]" started-at="2026-01-20T18:24:40 IST" name="tearDownClass" finished-at="2026-01-20T18:24:40 IST" duration-ms="5" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDownClass -->
